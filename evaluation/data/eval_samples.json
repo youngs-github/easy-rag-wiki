@@ -1,0 +1,920 @@
+[
+  {
+    "question": "矮毛法螺的最大体长纪录是多少毫米？",
+    "ground_truth": "最长纪录为95 mm。",
+    "expected_titles": [
+      "矮毛法螺"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "矮毛法螺通常栖息在什么类型的海岸环境？其最大栖息深度是多少？",
+    "ground_truth": "常见于岩礁海岸，栖息在低潮线以下，最深可达18 m。",
+    "expected_titles": [
+      "矮毛法螺"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "矮毛法螺在全球哪些主要海域有分布？请列举至少三个不同大洋或海域的名称。",
+    "ground_truth": "广泛分布于全世界热带海域，包括大西洋、欧洲海域、佛德角、墨西哥湾、加勒比海及印度洋的阿拉伯半岛东部、红海、马斯克林群岛、坦桑尼亚，也见于西太平洋的中国大陆、台湾、琉球、越南及印尼。",
+    "expected_titles": [
+      "矮毛法螺"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "奥登林山的最高海拔是多少米？",
+    "ground_truth": "626 NHN",
+    "expected_titles": [
+      "奥登林山"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么奥登林山成为知名的旅游胜地？",
+    "ground_truth": "由曼海姆或法兰克福的市区前往皆颇为便捷，山区内有多条行山径，森林中随处可见野生蓝莓、草莓和蕈类。",
+    "expected_titles": [
+      "奥登林山"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "奥登林山地区包含哪些县和非县辖城市？",
+    "ground_truth": "贝格施特拉瑟县、达姆施塔特-迪堡县、美因-陶伯县、米尔滕贝格县、内卡-奥登林山县、奥登林山县、莱茵-内卡县\n海德堡、达姆施塔特",
+    "expected_titles": [
+      "奥登林山"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "日本数学家秋山仁的出生日期是哪一天？",
+    "ground_truth": "1946年10月12日",
+    "expected_titles": [
+      "秋山仁"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "秋山仁为何被称为'雷鬼教授'？请依据文档说明原因。",
+    "ground_truth": "招牌发型是灰白的山羊胡和长发，经常上电视参与演出，外号雷鬼教授。",
+    "expected_titles": [
+      "秋山仁"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "秋山仁的本科毕业院校与博士学位授予机构是否相同？请结合文档内容回答。",
+    "ground_truth": "东京理科大学理学部应用数学科毕业\n取得东京理科大学理学博士学位",
+    "expected_titles": [
+      "秋山仁"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "亚麻籽油中ω-6脂肪酸与ω-3脂肪酸的比例是多少？",
+    "ground_truth": "亚麻籽油 1:2",
+    "expected_titles": [
+      "Ω-3脂肪酸"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "关于Ω-3脂肪酸，为什么老年人可能存在DHA缺乏？",
+    "ground_truth": "随着人年龄的增长，体内由ALA合成DHA的能力随之减退。因此，老年人可能存在DHA缺乏。",
+    "expected_titles": [
+      "Ω-3脂肪酸"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "印加果油与玉米油中ω-6与ω-3脂肪酸的比例差异如何影响体内类花生酸的合成类型？",
+    "ground_truth": "印加果油 1:1\n玉米油 46:1\n长链ω-3与ω-6脂肪酸的比例，直接影响合成所得的类花生酸种类。",
+    "expected_titles": [
+      "Ω-3脂肪酸"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "被子植物八纲系统是由哪些中国植物学家在1998年共同提出的？",
+    "ground_truth": "由中国植物学家吴征镒、路安民、汤彦承、陈之端、李德铢等于1998年提出",
+    "expected_titles": [
+      "被子植物八纲系统"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么被子植物八纲系统被认为有助于理解世界植物区系的形成和发展？",
+    "ground_truth": "以被子植物八纲系统进行分析不仅有助于认识中国被子植物的全貌，也有助于理解世界植物区系的形成和发展",
+    "expected_titles": [
+      "被子植物八纲系统"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "被子植物八纲系统具体包含哪八个纲的分类名称？",
+    "ground_truth": "木兰纲（Magnoliopsida）、樟纲（Lauropsida）、胡椒纲（Piperopsida）、石竹纲（Caryophyllopsida）、百合纲（Liliopsida）、毛茛纲（Ranunculopsida）、金缕梅纲（Hamamelidopsida）、蔷薇纲（Rosopsida）",
+    "expected_titles": [
+      "被子植物八纲系统"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "钛硅铁钠石是由哪位学者在何时何地首次发现的？",
+    "ground_truth": "它是由Breithaupt于1865年，在格陵兰岛西南部的伊利莫萨克侵入杂岩（Ilimaussaq）被发现。",
+    "expected_titles": [
+      "钛硅铁钠石"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "钛硅铁钠石与威尔克斯石为何能形成固溶体系列？",
+    "ground_truth": "钛硅铁钠石与威尔克斯石(Wilkinsonite),Na2fe2+4Fe3+2Si6O20,形成固融系列。",
+    "expected_titles": [
+      "钛硅铁钠石"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "钛硅铁钠石在哪些国家和地区有分布或研究报告？",
+    "ground_truth": "Narsaarsuk和格陵兰岛。俄罗斯科拉半岛上的Khibiny和Lovozero地块。俄罗斯的Yenisei Range，Krasnoyarsk Krai，。意大利的火山岛。美国，阿肯色州普拉斯基县小石城附近的花岗岩山和加利福尼亚索诺玛县的圣罗莎澳大利亚，Nandewar火山的Warrumbungle火山和新南威尔士州的Mount Warning杂岩； 以及昆士兰州的峰范围省。加拿大，埃兹萨山、Ilgachuz和Rainbow Range Shield 。",
+    "expected_titles": [
+      "钛硅铁钠石"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "克林顿·戴维孙在哪一年因电子绕射现象的研究获得诺贝尔物理学奖？",
+    "ground_truth": "戴维森和乔治·汤姆森于 1937 年一起荣获诺贝尔物理学奖。",
+    "expected_titles": [
+      "克林顿·戴维孙"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "关于克林顿·戴维孙，戴维森-革末实验如何验证了量子力学中的德布罗意假说？",
+    "ground_truth": "这实验确认了量子力学的一个关键思想，德布罗伊假说，物质拥有波动属性。特别地，他们的绕射观察促成了首次成功的电子波长的测量。",
+    "expected_titles": [
+      "克林顿·戴维孙"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "比较克林顿·戴维孙与乔治·汤姆森在电子绕射现象发现过程中的贡献有何异同？",
+    "ground_truth": "他与雷斯特·革末，在戴维森-革末实验里，共同合作发现电子绕射现象。因此，戴维森和乔治·汤姆森于 1937 年一起荣获诺贝尔物理学奖。汤姆森也在同时独立地发现电子绕射现象。",
+    "expected_titles": [
+      "克林顿·戴维孙"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "人类腋毛通常在青春期什么年龄开始出现？",
+    "ground_truth": "女孩大约于13岁，男孩则大约于15岁",
+    "expected_titles": [
+      "腋毛"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么参加公开游泳比赛的参赛者通常会脱掉包括腋毛在内的身上毛发？",
+    "ground_truth": "以减少在水中的阻力。",
+    "expected_titles": [
+      "腋毛"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "在动物本能中与现今社会中，人们对腋毛与体味关系的认知分别是什么？",
+    "ground_truth": "在动物本能中体味是求偶的工具之一。惟现今社会人们将腋毛视作异味（体味）的成因，而设法消除腋毛。",
+    "expected_titles": [
+      "腋毛"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "胶鼓菌属的模式种的完整学名及中文别名分别是什么？",
+    "ground_truth": "污胶鼓菌 Bulgaria inquinans (Pers.) Fr., 1822，胶陀螺",
+    "expected_titles": [
+      "胶鼓菌属"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "胶鼓菌属在生物分类系统中归属于哪个目和科？",
+    "ground_truth": "柔膜菌目胶鼓菌科下的一个属",
+    "expected_titles": [
+      "胶鼓菌属"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "胶鼓菌属的下属物种中，哪些物种的学名未标注命名者及年份信息？请列举全部。",
+    "ground_truth": "Bulgaria cyathiformis\nBulgaria geralensis\nBulgaria moelleriana\nBulgaria prunicola\nBulgaria pusilla\nBulgaria sydowii\nBulgaria turbinata\nBulgaria urnula",
+    "expected_titles": [
+      "胶鼓菌属"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "陆同兴于哪一年从安徽师范学院物理系毕业？",
+    "ground_truth": "1958年毕业于安徽师范学院（现安徽师范大学）物理系",
+    "expected_titles": [
+      "陆同兴"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "陆同兴因何获得中国物理学会第六届胡刚复物理奖？",
+    "ground_truth": "因对“激光光解——时间分辨电子自旋共振实验装置”的研制和研究，获得中国物理学会“第六届胡刚复物理奖”。",
+    "expected_titles": [
+      "陆同兴"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "陆同兴主编的教材中，哪本被列为安徽省“十一五”规划教材？该教材与其学术贡献领域有何关联？",
+    "ground_truth": "主编的《非线性物理概论》为安徽省“十一五”规划教材。主要从事激光、原子与分子物理、非线性物理领域的研究工作。",
+    "expected_titles": [
+      "陆同兴"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "中国化工集团有限公司是在哪一年成立的？",
+    "ground_truth": "中国化工集团公司于2004年成立，由中国昊华、中国蓝星等国有化学品企业合并而来",
+    "expected_titles": [
+      "中国化工集团"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么中国化工集团作为国内最大化学品生产企业，名气依然不够响亮？",
+    "ground_truth": "下属机构不少仍然“各自为政”，“中国化工”这一名号未得到突出",
+    "expected_titles": [
+      "中国化工集团"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "中国化工集团在2011年至2017年间完成了哪些重大国际收购？请按时间顺序列出。",
+    "ground_truth": "2011年集团旗下公司中国化工农化总公司收购以色列上市公司 60%股权(后改名为ADAMA )。2015年3月，该公司计划70亿欧元，向大股东Camfin持有26%股权，收购意大利轮胎制造商倍耐力。2016年1月11日，该公司以9.25亿欧元（66.44亿元人民币）收购德国克劳斯-玛菲。2017年6月7日，中国化工完成对全球最大农药生产商瑞士巴塞尔先正达的收购。",
+    "expected_titles": [
+      "中国化工集团"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "栗喉蜂虎的繁殖季节通常是什么时候？其卵的孵化期需要多少天？",
+    "ground_truth": "其繁殖季节通常在三月至六月之间，采一夫一妻制成对或群体筑巢。雌鸟每次产卵4—7枚，22—26天孵化。",
+    "expected_titles": [
+      "栗喉蜂虎"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "栗喉蜂虎在捕食具有毒针的昆虫时，为什么会将猎物的尾部在栖木上摩擦？",
+    "ground_truth": "若其猎物具有毒针，栗喉蜂虎会将其猎物的尾部在栖木上摩擦以排出毒液。",
+    "expected_titles": [
+      "栗喉蜂虎"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "栗喉蜂虎与黄喉蜂虎、黑胸蜂虎和彩虹蜂虎在外观上有何主要区别？",
+    "ground_truth": "相似种黄喉蜂虎与栗喉蜂虎的差异在前者喉部黄色，且具有黑色胸带；而黑胸蜂虎尾部为绿色，且亦具黑色胸带；彩虹蜂虎则有黑色尾部。",
+    "expected_titles": [
+      "栗喉蜂虎"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "2014年明尼苏达大学研究生在合成三甲基叠氮硅烷时发生了什么事故？",
+    "ground_truth": "2014年，明尼苏达大学的一名研究生在合成大量三甲基叠氮硅烷时发生的爆炸中受伤。",
+    "expected_titles": [
+      "三甲基叠氮硅烷"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么三甲基叠氮硅烷必须无水分保存？",
+    "ground_truth": "随着时间的流逝，三甲基叠氮硅烷水解会变成叠氮酸，因此必须无水分保存。",
+    "expected_titles": [
+      "三甲基叠氮硅烷"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "在有机化学反应中，三甲基叠氮硅烷相比叠氮酸有何优势，又存在什么潜在风险？",
+    "ground_truth": "在众多反应里，三甲基叠氮硅烷是比叠氮酸更安全的物质。但是，随着时间的流逝，三甲基叠氮硅烷水解会变成叠氮酸",
+    "expected_titles": [
+      "三甲基叠氮硅烷"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "硫氰酸亚铜作为半导体材料的宽带隙是多少电子伏特？",
+    "ground_truth": "宽带隙为3.6eV的半导体",
+    "expected_titles": [
+      "硫氰酸亚铜"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "硫氰酸亚铜的空穴电导率相对较差，可以通过哪些方法改善？",
+    "ground_truth": "它可以通过多种处理方法改善，例如暴露于氯气中或用(SCN)2掺杂。",
+    "expected_titles": [
+      "硫氰酸亚铜"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "硫氰酸亚铜与氧化亚铜相比，在用作防污涂料时有哪些优势？",
+    "ground_truth": "它与氧化亚铜相比，它是白色的，是更有效的杀菌剂。",
+    "expected_titles": [
+      "硫氰酸亚铜"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "澳大利亚动物协会最初成立于哪一年？",
+    "ground_truth": "澳大利亚动物协会成立于1980年",
+    "expected_titles": [
+      "澳大利亚动物协会"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "关于澳大利亚动物协会，2011年澳大利亚对印度尼西亚的活牛出口为何被暂时停牌？",
+    "ground_truth": "他们对2011年澳洲出口到印度尼西亚的澳牛展开调查，而此举也导致澳洲对印度尼西亚的贸易遭遇暂时停牌",
+    "expected_titles": [
+      "澳大利亚动物协会"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "澳大利亚动物协会的执行董事格林·欧吉和活动总监林恩·怀特在推动动物福利方面各自的主要贡献是什么？",
+    "ground_truth": "格林·欧吉是澳大利亚为动物福利提供服务时间最长的倡导者之一...她为澳大利亚各州及各领地在审查道德规范和动物福利法做出众多贡献。林恩·怀特自2003年以来对从澳大利亚出口至中东地区及印度尼西亚的活畜展开进行了多次调查研究...收集的证据导致先进的活畜出口公司由于动物虐待而遭遇起诉",
+    "expected_titles": [
+      "澳大利亚动物协会"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "阿里卡怪物最早的目击记录历史可以追溯到哪一年？",
+    "ground_truth": "阿里卡怪物的历史可追溯至1980年",
+    "expected_titles": [
+      "阿里卡怪物"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "针对智利阿塔卡马沙漠地带频繁出现的阿里卡怪物，公众和反对者对其真实身份分别提出了怎样的理论解释？",
+    "ground_truth": "有理论认为，阿里卡怪物是幸存的驰龙科恐龙，但反对者则认为阿里卡怪物只是场骗局。",
+    "expected_titles": [
+      "阿里卡怪物"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "结合阿里卡怪物的基础外形设定与2004年军官埃尔南·奎瓦斯的具体目击经历，该神秘生物在形态特征上呈现出哪些一致性的描述？",
+    "ground_truth": "阿里卡怪物是一种出没于智利境内阿塔卡马沙漠地带7英尺高、灰色皮肤、疑似小型双足恐龙的神秘动物。军官埃尔南·奎瓦斯亦是这次目击风暴中的一人，在驾车与另外4人穿过阿塔卡马沙漠时看见一只奇怪的动物，他认为那是一只双足恐龙。",
+    "expected_titles": [
+      "阿里卡怪物"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "关于自然环境，地球表面被海洋覆盖的比例大约是多少？",
+    "ground_truth": "地表将近71%是由海洋所覆盖（面积约362万平方千米）",
+    "expected_titles": [
+      "自然环境"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "关于自然环境，为什么地球大气中的臭氧层对保护地表生物至关重要？",
+    "ground_truth": "地球大气的臭氧层能够减少紫外线(UV)辐射到达地球表面的量，保护地表上生物的DNA不被紫外线损坏。",
+    "expected_titles": [
+      "自然环境"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "关于自然环境，气候和天气在时间尺度和定义上有何区别？",
+    "ground_truth": "气候包括温度，湿度，气压，风力，降水量，大气粒子数及众多其他气象要素在很长时期及特定区域内的统计数据。与气候相比，天气是指这些气象要素在近两周内的实时状态。",
+    "expected_titles": [
+      "自然环境"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "胡和生在哪一年当选中国科学院院士，成为中国数学界第一位女院士？",
+    "ground_truth": "1991年，胡和生当选中国科学院院士，成为中国数学界第一位女院士。",
+    "expected_titles": [
+      "胡和生"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么胡和生的毕业证书直到2014年才在华东师范大学档案馆被发现？",
+    "ground_truth": "当时因抗日战争而未被领取。",
+    "expected_titles": [
+      "胡和生"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "胡和生与丈夫谷超豪在学术身份上有何共同点，且她获得了哪项国际数学界荣誉？",
+    "ground_truth": "丈夫谷超豪教授，亦为著名数学家，亦是中科院院士。2002年国际数学家大会上授予诺特讲席（），为女数学家所能获得的莫大荣誉。",
+    "expected_titles": [
+      "胡和生"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "磷酸钍无水物通过水合物脱水制备时需要加热到多少摄氏度？",
+    "ground_truth": "无水物由水合物加热至850℃脱水得到",
+    "expected_titles": [
+      "磷酸钍"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "磷酸钍的十四水合物在制备过程中可能伴随生成哪种副产物？",
+    "ground_truth": "此反应也可以得到Th(HPO4)2·4H2O",
+    "expected_titles": [
+      "磷酸钍"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "磷酸钍无水物可通过哪两种化学反应制备？请分别说明反应物及对应温度条件。",
+    "ground_truth": "3 ThF4 + 4 BPO4 —1080℃→ Th3(PO4)4 + 4 BF3\n3 ThO2 + 4 BPO4 —1000℃→ Th3(PO4)4 + 2 B2O3",
+    "expected_titles": [
+      "磷酸钍"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "五加科植物在中国分布有多少个属和多少个种？",
+    "ground_truth": "中国有22属160多种",
+    "expected_titles": [
+      "五加科"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么天胡荽属和饰带花属被重新划归到五加科？",
+    "ground_truth": "根据基因分析被APG II 分类法划入五加科",
+    "expected_titles": [
+      "五加科"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "五加科植物的叶片排列方式和花序结构有哪些典型特征？",
+    "ground_truth": "叶片互生，很少轮生，单叶、羽状复叶或掌状复叶...伞状、头状、总状或穗状花序，很小但排列为大的花序中，组成圆锥状复花序",
+    "expected_titles": [
+      "五加科"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "植物毛状体按细胞结构可分为哪两种基本类型？",
+    "ground_truth": "单细胞还是多细胞",
+    "expected_titles": [
+      "毛状体"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么生长在干旱或严寒环境中的植物会演化出毛状体结构？",
+    "ground_truth": "通常植物是为了适应干旱、严寒，对抗强蒸腾、强紫外线、昆虫及植食性动物等的危害而长出毛状体；其可截留水滴、隔绝低温、或使掠食者无法吞咽。",
+    "expected_titles": [
+      "毛状体"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "比较植物叶片与藻类边缘细胞形成的毛状体在功能上有何差异？",
+    "ground_truth": "藻丝的鞘交叉形成持久的粘性网络，有助于维持土壤结构。通常植物是为了适应干旱、严寒，对抗强蒸腾、强紫外线、昆虫及植食性动物等的危害而长出毛状体；其可截留水滴、隔绝低温、或使掠食者无法吞咽。",
+    "expected_titles": [
+      "毛状体"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "望舒睑虎的成年体长（SVL）范围是多少？",
+    "ground_truth": "成年体长（SVL）76.08－83.60mm",
+    "expected_titles": [
+      "望舒睑虎"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "望舒睑虎的种加词命名依据是什么？",
+    "ground_truth": "望舒睑虎的种加词取自2000多年前中国古代诗歌《离骚》中提到的，在中国古代神话中为月驾车之神－“望舒”。这个名字也对应于本种的模式标本是于2021年中秋节期间采集标本的，中秋节是中国的一个传统节日，与满月有关。此外，这个名字指明本种具有类似月光的黄色。",
+    "expected_titles": [
+      "望舒睑虎"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "望舒睑虎的雄性和雌性在肛前孔数量上有何区别？",
+    "ground_truth": "雄性具有13个肛前孔，雌性无。",
+    "expected_titles": [
+      "望舒睑虎"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "细胞色素P450 2C19酶（CYP2C19）在临床使用中具体影响哪些药物的代谢？",
+    "ground_truth": "例如抗凝剂克拉匹多（又氯吡格雷，商品名波立维)，抗溃疡药物奥美拉唑，抗癫痫药物美芬妥因，抗疟疾药物氯胍和抗焦虑药安定。",
+    "expected_titles": [
+      "CYP2C19"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么白种人与东方人种在CYP2C19酶活性上存在差异？",
+    "ground_truth": "CYP2C19基因具有遗传多态性，其遗传多态性及缺陷是S-美芬妥英羟化代谢遗传多态性及种族差异的分子基础。",
+    "expected_titles": [
+      "CYP2C19"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "CYP2C19基因突变如何影响该酶的活性及其对药物代谢的作用？",
+    "ground_truth": "CYP2C19基因突变不仅影响CYP2C19酶活性，而且也影响CYP2C19的抑制和诱导。这种蛋白质是细胞色素P450多功能氧化酶系统的成员，参与异型生物质（如许多质子泵抑制剂和镇痛剂）的代谢。",
+    "expected_titles": [
+      "CYP2C19"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "腾讯游戏旗下的量子工作室（Quantum Studios）是在哪一年正式成立的？",
+    "ground_truth": "于2008年成立。",
+    "expected_titles": [
+      "量子工作室"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么量子工作室在2014年后不再作为独立运营的游戏工作室存在？",
+    "ground_truth": "2014年，腾讯互娱自研游戏组织体系进行调整，原量子工作室的相关职责和人员并入光子工作室旗下的各个工作室。",
+    "expected_titles": [
+      "量子工作室"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "量子工作室在并入光子工作室前曾开发过哪些游戏？这些游戏是否全部属于腾讯游戏旗下产品？",
+    "ground_truth": "曾开发《QQ自由幻想》、《QQ仙侠传》、《斗战神》等游戏。《QQ自由幻想》《QQ幻想世界》《QQ仙灵》《QQ仙侠传》《斗战神》《烽火战国》",
+    "expected_titles": [
+      "量子工作室"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "虎鱼在生物分类学中主要归属于哪几个科？",
+    "ground_truth": "非洲脂鲤科的狗脂鲤属\n丽鱼科\n血红脂鲤科",
+    "expected_titles": [
+      "虎鱼"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "虎鱼在旱季狩猎时为何可能对人类造成致命攻击？",
+    "ground_truth": "由于其锋利的牙齿和具有侵略性的狩猎方式，攻击可能是毁灭性的，目前已有一些死亡记录。",
+    "expected_titles": [
+      "虎鱼"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "虎鱼这一名称的由来与其哪些行为特征相关？",
+    "ground_truth": "由于被捕后争斗激烈以及外观类似虎而得名。",
+    "expected_titles": [
+      "虎鱼"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "在自由能-氧化态图中，法拉第常数F的精确数值是多少？",
+    "ground_truth": "F= 96,485J/（V mol）",
+    "expected_titles": [
+      "自由能-氧化数图"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么在使用自由能-氧化态图时必须明确标注pH值？",
+    "ground_truth": "自由能-氧化态图的形状在不同pH值下是不同的，因此必须指明该图所用的pH值。",
+    "expected_titles": [
+      "自由能-氧化数图"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "根据Frost的观点，元素电势图与自由能-氧化态图在实际应用中如何配合使用？他提出了什么改进建议？",
+    "ground_truth": "现在有许多无机化学家同时使用元素电势图和自由能-氧化态图，其中首先使用元素电势图获得定量数据，再将其转化为自由能-氧化态图，使得判读变得更容易。Frost建议说，可以在连线上标明电极电势，作为追加数据。",
+    "expected_titles": [
+      "自由能-氧化数图"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "卡尔·H·布兰斯出生于美国哪个城市？",
+    "ground_truth": "得克萨斯州达拉斯",
+    "expected_titles": [
+      "卡尔·H·布兰斯"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "卡尔·H·布兰斯在物理学领域的主要理论贡献是什么？",
+    "ground_truth": "布兰斯–迪克理论的提出者",
+    "expected_titles": [
+      "卡尔·H·布兰斯"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "卡尔·H·布兰斯与哪位学者共同提出了布兰斯–迪克理论？该理论属于哪个物理学分支？",
+    "ground_truth": "罗伯特·H·迪克\n广义相对论",
+    "expected_titles": [
+      "卡尔·H·布兰斯"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "电突触中神经元之间的缝隙连接距离是多少奈米？",
+    "ground_truth": "电突触是以两个神经元之间相距仅2至4奈米的缝隙连接作为传递信号的地方",
+    "expected_titles": [
+      "电突触"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么电突触常用于防卫反射等需要快速回应的神经系统场景？",
+    "ground_truth": "电突触的优点是传播速度较快，可以在更短的时间内传递信息。但是，由于缺乏增益，这种突触的突触后神经元受到的刺激的程度总是和突触前神经元的相同或更小。故电突触常常存在于神经系统中需要快速回应的地方，比如防卫反射。",
+    "expected_titles": [
+      "电突触"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "与化学突触相比，电突触在信号传递距离和方向性上有何特点？",
+    "ground_truth": "电突触是以两个神经元之间相距仅2至4奈米的缝隙连接作为传递信号的地方，相对于20-40奈米的化学突触来说小得多。电突触的另一种特点是，一般情况下它们是双向的（即允许兴奋从突触两侧的任意细胞发出），但有些电突触仍是单向的。",
+    "expected_titles": [
+      "电突触"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "高度抛光的银的发射率数值是多少？",
+    "ground_truth": "高度抛光的银的发射率只有大约0.02。",
+    "expected_titles": [
+      "发射率"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么材料颜色越暗且表面越粗糙时其发射率会更高？",
+    "ground_truth": "通常来说，材料颜色越暗表面越粗糙，其发射率就越接近1。材料的反射率越高，其发射率就越低。",
+    "expected_titles": [
+      "发射率"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "发射率、光谱发射率与光谱定向发射率在定义上有何区别？",
+    "ground_truth": "发射率定义为热辐射体的辐射出射度与处于相同温度的全辐射体的辐射出射度之比。光谱发射率定义为热辐射体的辐射出射度的光谱密集度与处于相同温度的全辐射体的光谱密集度之比。光谱定向发射率定义为热辐射体给定方向的辐射亮度的光谱密集度与处于相同温度的全辐射体辐射亮度的光谱密集度之比。",
+    "expected_titles": [
+      "发射率"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "菲利普·克莱蒙在哪一年首次描述了焦磷酸四乙酯（TEPP）的合成方法？",
+    "ground_truth": "在1854年首次描述了焦磷酸四乙酯（TEPP）的合成方法。",
+    "expected_titles": [
+      "菲利普·克莱蒙"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "菲利普·克莱蒙在哪个实验室工作期间取得了其最著名的化学成就？",
+    "ground_truth": "他在阿道夫·武尔茨于巴黎的实验室工作",
+    "expected_titles": [
+      "菲利普·克莱蒙"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "菲利普·克莱蒙的学术著作《辛基化合物的研究》发表年份与其获得法国荣誉军团勋章军官勋位之间存在怎样的时间关联？",
+    "ground_truth": "辛基化合物的研究（Recherches sur les composés octyliques，1870年）\n法国荣誉军团勋章（军官勋位）",
+    "expected_titles": [
+      "菲利普·克莱蒙"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "弗罗茨瓦夫大学植物园成立于哪一年？",
+    "ground_truth": "成立于1811年",
+    "expected_titles": [
+      "弗罗茨瓦夫大学植物园"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "弗罗茨瓦夫大学植物园在拿破仑战争期间遭到破坏的原因是什么？",
+    "ground_truth": "在拿破仑战争期间，城市防御工事被摧毁后，植物园遭到破坏",
+    "expected_titles": [
+      "弗罗茨瓦夫大学植物园"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "弗罗茨瓦夫大学植物园在波兰植物园中的历史地位如何？其文物保护 status 经历了哪些重要时间节点？",
+    "ground_truth": "它是波兰第二古老的此类植物园，仅次于克拉科夫的雅盖隆大学植物园。1974年被列为下西里西亚文物保护单位，1994年起被列入历史名城保护中心。",
+    "expected_titles": [
+      "弗罗茨瓦夫大学植物园"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "中国科学院生物物理研究所成立于哪一年？",
+    "ground_truth": "1958",
+    "expected_titles": [
+      "中国科学院生物物理研究所"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "中国科学院生物物理研究所在1967年实行军事管制的原因是什么？",
+    "ground_truth": "受文化大革命冲击，为保证重要科研工作的正常进行，生物物理研究所实行军事管制。",
+    "expected_titles": [
+      "中国科学院生物物理研究所"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "中国科学院生物物理研究所下属的生物大分子国家重点实验室和脑与认知科学国家重点实验室分别是在哪一年通过验收并正式开放运行的？",
+    "ground_truth": "1991年1月通过验收并正式开放运行。2007年通过验收并正式开放运行。",
+    "expected_titles": [
+      "中国科学院生物物理研究所"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "联二甲胂在干燥空气中的化学性质是什么？",
+    "ground_truth": "联二甲胂在干燥空气中会自燃。",
+    "expected_titles": [
+      "联二甲胂"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "为什么联二甲胂在研究实验室中被广泛使用？",
+    "ground_truth": "联二甲胂被用来试图证明约恩斯·贝尔塞柳斯的自由基理论，这导致在研究实验室中广泛使用联二甲胂。",
+    "expected_titles": [
+      "联二甲胂"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "联二甲胂在第一次世界大战期间的应用尝试与其作为过渡金属配体的特性有何不同？",
+    "ground_truth": "在第一次世界大战期间，曾考虑过将联二甲胂用作化学武器，但从未在战争中使用过。无机化学家发现了联二甲胂作为过渡金属配体的特性。",
+    "expected_titles": [
+      "联二甲胂"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "矿物黄丹在室温下的莫氏硬度和比重分别是多少？",
+    "ground_truth": "在室温下，黄丹形成柔软的（莫氏硬度为2）黄色至红黄色，土状或鳞片状的物质，比重为9.64。",
+    "expected_titles": [
+      "黄丹 (矿物)"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "矿物黄丹在自然界中通常是由什么地质过程形成的？",
+    "ground_truth": "它可能作为其他含铅矿物的氧化产物，例如方铅矿、车轮矿、硫锑铅矿等。",
+    "expected_titles": [
+      "黄丹 (矿物)"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  },
+  {
+    "question": "矿物黄丹与密陀僧作为一氧化铅（PbO）的两种不同晶形，它们的晶体结构分别属于什么晶系？",
+    "ground_truth": "黄丹（）是具有正交晶系结构的含铅氧化物矿物。一氧化铅有两种不同的晶形。四方晶系的被称为密陀僧。",
+    "expected_titles": [
+      "黄丹 (矿物)"
+    ],
+    "domain": "自然科学",
+    "source_doc_id": ""
+  }
+]
