@@ -104,8 +104,6 @@ def main():
                 "relevance": r.relevance,
                 "completeness": r.completeness,
                 "conciseness": r.conciseness,
-                "answer_coverage": r.answer_coverage,
-                "context_precision": r.context_precision,
                 "context_recall": r.context_recall,
                 "hit_rate": r.hit_rate,
                 "retrieval_accuracy": r.retrieval_accuracy,

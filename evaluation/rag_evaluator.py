@@ -47,7 +47,6 @@ class EvalResult:
     conciseness: float = 0.0
 
     # 检索质量指标
-    context_precision: float = 0.0
     context_recall: float = 0.0
     hit_rate: float = 0.0
     retrieval_accuracy: float = 0.0
@@ -65,8 +64,9 @@ class RAGEvaluator:
     def __init__(self, rag_engine: RAGEngine = None):
         self.engine = rag_engine or RAGEngine()
         self.engine.initialize()
-        # 评估打分LLM：跟随USE_REMOTE_LLM配置
+        # 评估打分LLM：跟随USE_REMOTE_LLM配置，异常时回退到本地LLM
         self._eval_llm = get_llm() if settings.USE_REMOTE_LLM else get_local_llm()
+        self._fallback_llm = get_local_llm() if settings.USE_REMOTE_LLM else None
 
     # ==================== LLM评估指标 ====================
 
@@ -112,15 +112,13 @@ class RAGEvaluator:
     ) -> Dict[str, float]:
         """合并计算所有LLM评估指标（1次LLM调用）
 
-        合并 faithfulness、relevance、completeness、conciseness、context_precision 为一次调用。
-        context_precision由LLM判断检索文档与问题的相关程度。
+        合并 faithfulness、relevance、completeness、conciseness 为一次调用。
         """
         defaults = {
             "faithfulness": 0.5,
             "relevance": 0.5,
             "completeness": 0.5,
             "conciseness": 0.5,
-            "context_precision": 0.5,
         }
 
         if not answer or not question:
@@ -159,20 +157,21 @@ class RAGEvaluator:
    - 0.8-1.0：简洁精炼，无重复或无关内容
    - 0.5-0.7：有少量冗余但不严重
    - 0.0-0.4：大量重复或无关内容
-5. context_precision（检索精确度）：检索到的文档中，有多少比例与问题真正相关且有助于回答。
-   - 0.8-1.0：绝大多数文档都与问题高度相关
-   - 0.5-0.7：部分文档相关，部分无关
-   - 0.0-0.4：大部分文档与问题无关
 
 请返回JSON格式：
-{{"faithfulness": 0.8, "relevance": 0.9, "completeness": 0.7, "conciseness": 0.8, "context_precision": 0.85}}"""
+{{"faithfulness": 0.8, "relevance": 0.9, "completeness": 0.7, "conciseness": 0.8}}"""
 
+        system_prompt = (
+            "你是一个专业的RAG系统评估专家，请客观公正地评分。仅返回JSON格式结果。"
+        )
+
+        # 第一优先级：主LLM（重试3次）
         try:
             parsed = None
             for attempt in range(3):
                 result = llm.generate(
                     prompt,
-                    system_prompt="你是一个专业的RAG系统评估专家，请客观公正地评分。仅返回JSON格式结果。",
+                    system_prompt=system_prompt,
                     temperature=0.1,
                     max_tokens=500,
                 )
@@ -182,17 +181,36 @@ class RAGEvaluator:
 
                 parsed = self._parse_llm_score_json(result, defaults)
                 if parsed is not None:
-                    break
+                    return parsed
 
                 logger.warning(
-                    f"无法从评估LLM返回中提取JSON(第{attempt + 1}次): {result[:200]}"
+                    f"无法从评估LLM返回中提取JSON(第{attempt + 1}次): {result.replace('\n', ' ')[:200]}"
                 )
 
-            if parsed is not None:
-                return parsed
-
         except Exception as e:
-            logger.error(f"计算LLM评估指标异常: {e}")
+            logger.error(f"主LLM评估异常: {e}")
+
+        # 第二优先级：本地LLM兜底（仅当主LLM为远程时）
+        if self._fallback_llm:
+            try:
+                logger.info("主LLM失败，回退到本地LLM评估")
+                for attempt in range(2):
+                    result = self._fallback_llm.generate(
+                        prompt,
+                        system_prompt=system_prompt,
+                        temperature=0.1,
+                        max_tokens=500,
+                    )
+                    if not result:
+                        continue
+                    parsed = self._parse_llm_score_json(result, defaults)
+                    if parsed is not None:
+                        return parsed
+            except Exception as e:
+                logger.error(f"本地LLM兜底评估也失败: {e}")
+
+        # 第三优先级：返回默认值
+        logger.warning("所有LLM评估均失败，使用默认值")
         return defaults
 
     # ==================== 检索质量指标 ====================
@@ -517,7 +535,6 @@ class RAGEvaluator:
         result.relevance = llm_metrics["relevance"]
         result.completeness = llm_metrics["completeness"]
         result.conciseness = llm_metrics["conciseness"]
-        result.context_precision = llm_metrics["context_precision"]
 
         # 检索质量指标（算法计算）
         result.context_recall = self._calculate_context_recall(
@@ -563,8 +580,6 @@ class RAGEvaluator:
             "avg_completeness": sum(r.completeness for r in results) / len(results),
             "avg_conciseness": sum(r.conciseness for r in results) / len(results),
             # 检索质量
-            "avg_context_precision": sum(r.context_precision for r in results)
-            / len(results),
             "avg_context_recall": sum(r.context_recall for r in results) / len(results),
             "avg_hit_rate": sum(r.hit_rate for r in results) / len(results),
             "avg_retrieval_accuracy": sum(r.retrieval_accuracy for r in results)
@@ -586,8 +601,7 @@ class RAGEvaluator:
         for domain, domain_results in domain_metrics.items():
             metrics[f"{domain}_count"] = len(domain_results)
             metrics[f"{domain}_overall"] = sum(
-                (r.faithfulness + r.relevance + r.context_precision + r.context_recall)
-                / 4
+                (r.faithfulness + r.relevance + r.context_recall) / 3
                 for r in domain_results
             ) / len(domain_results)
 
@@ -606,7 +620,6 @@ class RAGEvaluator:
         print(f"  简洁性 (Conciseness):    {result.conciseness:.2f}")
 
         print("\n【检索质量】")
-        print(f"  上下文精确度 (Precision): {result.context_precision:.2f}")
         print(f"  上下文召回率 (Recall):    {result.context_recall:.2f}")
         print(f"  命中率 (Hit Rate):        {result.hit_rate:.2f}")
         print(f"  检索准确率 (Accuracy):    {result.retrieval_accuracy:.2f}")
@@ -630,7 +643,6 @@ class RAGEvaluator:
         print(f"  简洁性 (Conciseness):    {metrics['avg_conciseness']:.2f}")
 
         print("\n【检索质量指标】")
-        print(f"  上下文精确度 (Precision): {metrics['avg_context_precision']:.2f}")
         print(f"  上下文召回率 (Recall):    {metrics['avg_context_recall']:.2f}")
         print(f"  命中率 (Hit Rate):        {metrics['avg_hit_rate']:.2f}")
         print(f"  检索准确率 (Accuracy):    {metrics['avg_retrieval_accuracy']:.2f}")
